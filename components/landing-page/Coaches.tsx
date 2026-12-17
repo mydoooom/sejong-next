@@ -151,6 +151,7 @@ export default function Coaches({data}: Props) {
                                 >
                                     <em>{coach[getPropertyWithSuffix('subtitle', locale)]}</em>
                                 </Typography>
+                                <div>{convertHtmlToReact(coach[getPropertyWithSuffix('cardText', locale)])}</div>
                             </CardContent>
                             <Button
                                 className={styles.button}
