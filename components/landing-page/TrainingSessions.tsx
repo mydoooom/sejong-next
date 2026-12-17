@@ -26,10 +26,10 @@ export default function TrainingSessions({gMapsApiKey}: Props) {
             address: 'Horáčkova 1100',
             city: `${t('prague', {ns: 'common'})} 4 – Pankrác`,
             groups: [
-                {
-                    name: t('children-6-9', {ns: 'common'}),
-                    time: `${t('wednesday', {ns: 'common'})} 16:30 – 17:30`,
-                },
+                // {
+                //     name: t('children-6-9', {ns: 'common'}),
+                //     time: `${t('wednesday', {ns: 'common'})} 16:30 – 17:30`,
+                // },
                 {
                     name: t('children-10-15', {ns: 'common'}),
                     time: `${t('tuesday-and-thursday', {ns: 'common'})} 16:30 – 17:30`,
